@@ -10,4 +10,4 @@
 - **Windows (портативная версия):** `MandlMusic-Windows-x64.zip`
 - **Android (современные телефоны):** `app-arm64-v8a-release.apk`
 - **Android (универсальный APK):** `app-release.apk`
-- v1.0.2
+- v1.0.3
